@@ -34,7 +34,7 @@ h2.big{text-indent:3.6em}
 .intro{align-self:flex-end;width:min(27vw,380px);min-width:256px;padding:24px;display:grid;gap:28px;font-weight:500}
 .row{display:flex;gap:32px}
 .split{display:grid;grid-template-columns:1fr 1fr}
-.reel img{height:100%;max-height:1100px;object-position:50% 70%}
+.reel video{display:block;width:100%;height:100%;max-height:1100px;object-fit:cover;object-position:50% 30%;background:#0b0b0b}
 .pad{padding:40px clamp(20px,4vw,64px) 24px 16px;display:flex;flex-direction:column;justify-content:space-between;gap:56px}
 .langs{width:min(100%,400px)}
 .langs div{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0}
@@ -62,7 +62,7 @@ th:last-child,td:last-child{text-align:right;font-variant-numeric:tabular-nums}
 .intro{align-self:stretch;width:auto;padding:120px 16px 20px;gap:16px;background:linear-gradient(transparent,rgba(11,11,11,.85) 45%)}
 .hero .name{background:rgba(11,11,11,.85)}
 .split,.packs{grid-template-columns:1fr}
-.reel img{height:auto;max-height:none;aspect-ratio:4/5;object-position:50% 45%}
+.reel video{height:auto;max-height:none;aspect-ratio:9/16}
 .pad{padding:32px 16px 28px;gap:36px}
 h2.big{text-indent:2em}
 .numbers{padding:32px 16px 0}
@@ -91,7 +91,7 @@ h2.big{text-indent:2em}
 </header>
 <main>
 <section class="split light reel">
-<a href="https://www.instagram.com/reel/DTReljOEkN8/" aria-label="Watch the language Reel on Instagram"><img src="images/reel.jpg" width="361" height="640" alt="Cover of the language Reel: Misha speaking into a small microphone under six country flags"></a>
+<video controls playsinline preload="none" width="720" height="1282" poster="images/language-video.jpg" aria-label="Misha speaking in six languages, 1 minute 22 seconds"><source src="video/languages.mp4" type="video/mp4"></video>
 <div class="pad">
 <h2 class="big">Misha made one Reel in every language he speaks. It reached 1.4 million plays.</h2>
 <dl class="langs">
@@ -102,7 +102,7 @@ h2.big{text-indent:2em}
 <div><dt lang="zh" style="font-family:'Noto Sans SC',sans-serif">你好</dt><dd class="soft">Chinese</dd></div>
 <div><dt lang="ja" style="font-family:'Noto Sans JP',sans-serif">こんにちは</dt><dd class="soft">Japanese</dd></div>
 </dl>
-<p><a href="https://www.instagram.com/reel/DTReljOEkN8/"><strong>Speaking in every language I know</strong></a><br><span class="soft">102K likes, 2.4K comments</span></p>
+<p><a href="https://www.instagram.com/reel/DTReljOEkN8/"><strong>See the original Reel on Instagram</strong></a><br><span class="soft">102K likes, 2.4K comments</span></p>
 </div>
 </section>
 <section class="numbers dark">
